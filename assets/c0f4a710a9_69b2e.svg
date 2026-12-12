@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Health-heart-pulse (&#229;&#129;&#165;&#229;&#186;&#183;&#229;&#191;&#131;&#231;&#148;&#181;)">
+<path id="&#229;&#129;&#165;&#229;&#186;&#183; &#194;&#183; &#229;&#191;&#131;&#229;&#189;&#162;&#229;&#191;&#131;&#231;&#148;&#181;&#229;&#155;&#190;" d="M6.53333 13.9H10.1333L11.9833 10.3L14.5833 17.7L16.9833 13.3L18.3833 14.9H21.4333M14 24.5L4.28333 14.85C3.03333 13.6 2.33333 11.9 2.33333 10.1C2.33333 6.45 5.08333 3.5 8.63333 3.5C10.8833 3.5 12.7833 4.65 14 6.5C15.2133 4.65 17.1133 3.5 19.3666 3.5C22.9166 3.5 25.6666 6.45 25.6666 10.1C25.6666 11.9 24.9666 13.6 23.7166 14.85L14 24.5Z" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_14)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_14" x1="2.33333" y1="14" x2="25.6666" y2="14" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1A6BF0"/>
+<stop offset="1" stop-color="#1EA6FC"/>
+</linearGradient>
+</defs>
+</svg>

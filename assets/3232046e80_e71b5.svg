@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16.5575" height="19.869" viewBox="0 0 16.5575 19.869" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Microphone" clip-path="url(#clip0_0_19)">
+<path id="Vector" d="M8.27846 0.82783C10.1074 0.82783 11.59 2.31044 11.59 4.13933V8.27871C11.59 10.1076 10.1074 11.5902 8.27846 11.5902C6.44957 11.5902 4.96696 10.1076 4.96696 8.27871V4.13933C4.96696 2.31044 6.44957 0.82783 8.27846 0.82783Z" stroke-width="1.65575" stroke="#1EA6FC"/>
+<path id="Vector_2" d="M2.4833 8.27881V9.93456C2.4833 11.4715 3.09385 12.9455 4.18065 14.0323C5.26745 15.1191 6.74146 15.7297 8.27843 15.7297M8.27843 15.7297C9.81539 15.7297 11.2894 15.1191 12.3762 14.0323C13.463 12.9455 14.0736 11.4715 14.0736 9.93456V8.27881M8.27843 15.7297V19.0412M8.27843 19.0412H4.96692M8.27843 19.0412H11.5899" stroke-width="1.65575" stroke-linecap="round" stroke="#1EA6FC"/>
+</g>
+<defs>
+<clipPath id="clip0_0_19">
+<rect width="16.5575" height="19.869" fill="white"/>
+</clipPath>
+</defs>
+</svg>

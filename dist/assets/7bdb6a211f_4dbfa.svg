@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="28.0154" height="28.0154" viewBox="0 0 28.0154 28.0154" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="chat">
+<path id="Chat" d="M8.33809 9.50524H19.6773M8.33809 15.0083H15.6751M7.33754 3.50193H20.6779C23.4414 3.50193 25.6806 5.74116 25.6806 8.50469V16.0088C25.6806 18.7723 23.4414 21.0116 20.6779 21.0116H11.3397L5.83672 24.5135V20.7834C3.8076 20.1461 2.33479 18.2501 2.33479 16.0088V8.50469C2.33479 5.74116 4.57402 3.50193 7.33754 3.50193Z" stroke-width="2.30127" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_48)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_48" x1="2.33479" y1="14.0077" x2="25.6806" y2="14.0077" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1A6BF0"/>
+<stop offset="1" stop-color="#1EA6FC"/>
+</linearGradient>
+</defs>
+</svg>
